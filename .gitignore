@@ -1,0 +1,4 @@
+# jamais de secrets dans Git
+*secret*.yaml
+.env
+*.env
