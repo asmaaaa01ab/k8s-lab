@@ -1,0 +1,8 @@
+﻿NAME                                        CONTROLLER                                      ACCEPTED   AGE
+gatewayclass.gateway.networking.k8s.io/eg   gateway.envoyproxy.io/gatewayclass-controller   True       4d23h
+
+NAME                                   CLASS   ADDRESS   PROGRAMMED   AGE
+gateway.gateway.networking.k8s.io/eg   eg                False        4d23h
+
+NAME                                      HOSTNAMES   AGE
+httproute.gateway.networking.k8s.io/app               4d23h
