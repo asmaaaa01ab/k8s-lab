@@ -1,0 +1,12 @@
+﻿NAME                        CPU(cores)   MEMORY(bytes)   
+api-779479447f-5qbtc        46m          48Mi            
+api-779479447f-6bdsc        51m          47Mi            
+api-779479447f-hzmbj        52m          47Mi            
+api-779479447f-lw4mh        44m          47Mi            
+api-779479447f-m7pnv        48m          48Mi            
+api-779479447f-vmpct        49m          48Mi            
+api-779479447f-zttjm        47m          65Mi            
+charge                      655m         2Mi             
+frontend-5d8cd4db64-85fqv   0m           10Mi            
+frontend-5d8cd4db64-dpx95   0m           10Mi            
+postgres-0                  1m           35Mi            
