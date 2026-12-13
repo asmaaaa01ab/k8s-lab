@@ -1,0 +1,21 @@
+﻿NAME                                READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/app-prod-api        3/3     3            3           21m
+deployment.apps/app-prod-frontend   3/3     3            3           21m
+deployment.apps/app-prod-postgres   1/1     1            1           21m
+
+NAME                                     READY   STATUS    RESTARTS   AGE
+pod/app-prod-api-646b469c8b-h9kr8        1/1     Running   0          21m
+pod/app-prod-api-646b469c8b-l9h86        1/1     Running   0          21m
+pod/app-prod-api-646b469c8b-vhxgh        1/1     Running   0          21m
+pod/app-prod-frontend-6498dd9c9-4p2cv    1/1     Running   0          21m
+pod/app-prod-frontend-6498dd9c9-9fkp6    1/1     Running   0          21m
+pod/app-prod-frontend-6498dd9c9-nqv4j    1/1     Running   0          21m
+pod/app-prod-postgres-75498c759f-445fj   1/1     Running   0          21m
+
+NAME                                    STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/app-prod-pgdata   Bound    pvc-9d66840b-598c-4bcb-bd57-09c7d0fac8ab   5Gi        RWO            standard       <unset>                 21m
+
+NAME               TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/api        ClusterIP   10.96.205.20    <none>        8000/TCP   21m
+service/frontend   ClusterIP   10.96.82.118    <none>        8080/TCP   21m
+service/postgres   ClusterIP   10.96.180.209   <none>        5432/TCP   21m

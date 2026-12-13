@@ -1,0 +1,4 @@
+﻿NAME    	NAMESPACE           	REVISION	UPDATED                              	STATUS  	CHART              	APP VERSION
+app-dev 	dev                 	4       	2026-12-13 11:40:43.6142689 +0000 UTC	deployed	ensah-app-0.1.0    	1.16.0     
+app-prod	prod                	1       	2026-12-13 11:22:53.652619 +0000 UTC 	deployed	ensah-app-0.1.0    	1.16.0     
+eg      	envoy-gateway-system	1       	2026-12-01 12:17:49.8462937 +0000 UTC	deployed	gateway-helm-1.10.0	v1.10.0    
