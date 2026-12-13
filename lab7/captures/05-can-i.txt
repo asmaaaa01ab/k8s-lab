@@ -1,0 +1,19 @@
+﻿===== TEST RBAC : ServiceAccount lecteur =====
+
+1. Autorisation de lister les pods dans dev :
+yes
+
+2. Autorisation de supprimer les pods dans dev :
+no
+
+3. Autorisation de lister les secrets dans dev :
+no
+
+4. Tentative d'accès aux pods dans prod :
+kubectl : Error from server (Forbidden): pods is forbidden: User "system:serviceaccount:dev:lecteur" cannot list resource "pods" in API group "" in the namespace "prod"
+At line:1 char:1
++ kubectl get pods -n prod --as=system:serviceaccount:dev:lecteur 2>&1  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...amespace "prod":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

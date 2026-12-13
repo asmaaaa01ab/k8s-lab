@@ -1,0 +1,4 @@
+﻿NAME                    POD-SELECTOR            AGE
+allow-api-to-postgres   app=postgres            4m38s
+allow-gateway-to-app    app in (api,frontend)   4m27s
+default-deny-ingress    <none>                  6m6s

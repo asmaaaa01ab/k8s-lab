@@ -1,0 +1,58 @@
+﻿apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"gateway.networking.k8s.io/v1","kind":"HTTPRoute","metadata":{"annotations":{},"name":"app","namespace":"dev"},"spec":{"parentRefs":[{"name":"eg"}],"rules":[{"backendRefs":[{"name":"api","port":8000}],"matches":[{"path":{"type":"PathPrefix","value":"/api"}}]},{"backendRefs":[{"name":"frontend","port":80}],"matches":[{"path":{"type":"PathPrefix","value":"/"}}]}]}}
+  creationTimestamp: "2026-12-01T12:24:59Z"
+  generation: 1
+  name: app
+  namespace: dev
+  resourceVersion: "6272"
+  uid: 69061085-eaaf-42f5-9b69-77171dad0c31
+spec:
+  parentRefs:
+  - group: gateway.networking.k8s.io
+    kind: Gateway
+    name: eg
+  rules:
+  - backendRefs:
+    - group: ""
+      kind: Service
+      name: api
+      port: 8000
+      weight: 1
+    matches:
+    - path:
+        type: PathPrefix
+        value: /api
+  - backendRefs:
+    - group: ""
+      kind: Service
+      name: frontend
+      port: 80
+      weight: 1
+    matches:
+    - path:
+        type: PathPrefix
+        value: /
+status:
+  parents:
+  - conditions:
+    - lastTransitionTime: "2026-12-01T12:24:59Z"
+      message: Route is accepted
+      observedGeneration: 1
+      reason: Accepted
+      status: "True"
+      type: Accepted
+    - lastTransitionTime: "2026-12-01T12:24:59Z"
+      message: Resolved all the Object references for the Route
+      observedGeneration: 1
+      reason: ResolvedRefs
+      status: "True"
+      type: ResolvedRefs
+    controllerName: gateway.envoyproxy.io/gatewayclass-controller
+    parentRef:
+      group: gateway.networking.k8s.io
+      kind: Gateway
+      name: eg

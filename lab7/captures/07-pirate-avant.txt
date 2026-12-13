@@ -1,0 +1,13 @@
+﻿kubectl : All commands and output from this session will be recorded in container logs, including credentials and sensitive information passed through the command 
+prompt.
+At line:1 char:1
++ kubectl run pirate -n dev --rm -it --restart=Never --image=busybox:1. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (All commands an...command prompt.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+If you don't see a command prompt, try pressing enter.
+nc: postgres (10.96.195.222:5432): Connection timed out
+Session ended, resume using 'kubectl attach pirate -c pirate -n dev -i -t' command
+pod "pirate" deleted from dev namespace
+pod dev/pirate terminated (Error)
