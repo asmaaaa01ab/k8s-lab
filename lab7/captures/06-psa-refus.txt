@@ -1,0 +1,46 @@
+﻿LAST SEEN   TYPE     REASON                  OBJECT                                    MESSAGE
+45m         Normal   ScalingReplicaSet       deployment/app-prod-api                   Scaled up replica set app-prod-api-646b469c8b from 0 to 3
+45m         Normal   ScalingReplicaSet       deployment/app-prod-postgres              Scaled up replica set app-prod-postgres-75498c759f from 0 to 1
+45m         Normal   WaitForFirstConsumer    persistentvolumeclaim/app-prod-pgdata     waiting for first consumer to be created before binding
+45m         Normal   ScalingReplicaSet       deployment/app-prod-frontend              Scaled up replica set app-prod-frontend-6498dd9c9 from 0 to 3
+45m         Normal   Pulling                 pod/app-prod-frontend-6498dd9c9-9fkp6     Pulling image "nginxinc/nginx-unprivileged:1.27"
+45m         Normal   ExternalProvisioning    persistentvolumeclaim/app-prod-pgdata     Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+45m         Normal   Pulled                  pod/app-prod-api-646b469c8b-h9kr8         Container image "ensah/api:1.0" already present on machine and can be accessed by the pod
+45m         Normal   SuccessfulCreate        replicaset/app-prod-postgres-75498c759f   Created pod: app-prod-postgres-75498c759f-445fj
+45m         Normal   Scheduled               pod/app-prod-api-646b469c8b-vhxgh         Successfully assigned prod/app-prod-api-646b469c8b-vhxgh to tp-k8s-worker2
+45m         Normal   Pulled                  pod/app-prod-api-646b469c8b-vhxgh         Container image "ensah/api:1.0" already present on machine and can be accessed by the pod
+45m         Normal   Provisioning            persistentvolumeclaim/app-prod-pgdata     External provisioner is provisioning volume for claim "prod/app-prod-pgdata"
+45m         Normal   Scheduled               pod/app-prod-frontend-6498dd9c9-nqv4j     Successfully assigned prod/app-prod-frontend-6498dd9c9-nqv4j to tp-k8s-worker2
+45m         Normal   SuccessfulCreate        replicaset/app-prod-api-646b469c8b        Created pod: app-prod-api-646b469c8b-h9kr8
+45m         Normal   SuccessfulCreate        replicaset/app-prod-api-646b469c8b        Created pod: app-prod-api-646b469c8b-vhxgh
+45m         Normal   SuccessfulCreate        replicaset/app-prod-api-646b469c8b        Created pod: app-prod-api-646b469c8b-l9h86
+45m         Normal   Scheduled               pod/app-prod-api-646b469c8b-l9h86         Successfully assigned prod/app-prod-api-646b469c8b-l9h86 to tp-k8s-worker
+45m         Normal   Scheduled               pod/app-prod-frontend-6498dd9c9-4p2cv     Successfully assigned prod/app-prod-frontend-6498dd9c9-4p2cv to tp-k8s-worker
+45m         Normal   Pulling                 pod/app-prod-frontend-6498dd9c9-4p2cv     Pulling image "nginxinc/nginx-unprivileged:1.27"
+45m         Normal   SuccessfulCreate        replicaset/app-prod-frontend-6498dd9c9    Created pod: app-prod-frontend-6498dd9c9-nqv4j
+45m         Normal   SuccessfulCreate        replicaset/app-prod-frontend-6498dd9c9    Created pod: app-prod-frontend-6498dd9c9-4p2cv
+45m         Normal   SuccessfulCreate        replicaset/app-prod-frontend-6498dd9c9    Created pod: app-prod-frontend-6498dd9c9-9fkp6
+45m         Normal   Scheduled               pod/app-prod-frontend-6498dd9c9-9fkp6     Successfully assigned prod/app-prod-frontend-6498dd9c9-9fkp6 to tp-k8s-worker
+45m         Normal   Scheduled               pod/app-prod-api-646b469c8b-h9kr8         Successfully assigned prod/app-prod-api-646b469c8b-h9kr8 to tp-k8s-worker
+45m         Normal   Pulled                  pod/app-prod-frontend-6498dd9c9-nqv4j     Container image "nginxinc/nginx-unprivileged:1.27" already present on machine and can be accessed by the pod
+45m         Normal   Pulled                  pod/app-prod-api-646b469c8b-l9h86         Container image "ensah/api:1.0" already present on machine and can be accessed by the pod
+45m         Normal   Created                 pod/app-prod-api-646b469c8b-l9h86         Container created
+45m         Normal   Started                 pod/app-prod-api-646b469c8b-vhxgh         Container started
+45m         Normal   Started                 pod/app-prod-api-646b469c8b-l9h86         Container started
+45m         Normal   Created                 pod/app-prod-frontend-6498dd9c9-nqv4j     Container created
+45m         Normal   Started                 pod/app-prod-frontend-6498dd9c9-nqv4j     Container started
+45m         Normal   Created                 pod/app-prod-api-646b469c8b-vhxgh         Container created
+45m         Normal   Started                 pod/app-prod-api-646b469c8b-h9kr8         Container started
+45m         Normal   Created                 pod/app-prod-api-646b469c8b-h9kr8         Container created
+45m         Normal   ProvisioningSucceeded   persistentvolumeclaim/app-prod-pgdata     Successfully provisioned volume pvc-9d66840b-598c-4bcb-bd57-09c7d0fac8ab
+45m         Normal   Pulling                 pod/app-prod-postgres-75498c759f-445fj    Pulling image "postgres:16"
+45m         Normal   Scheduled               pod/app-prod-postgres-75498c759f-445fj    Successfully assigned prod/app-prod-postgres-75498c759f-445fj to tp-k8s-worker2
+40m         Normal   Created                 pod/app-prod-frontend-6498dd9c9-9fkp6     Container created
+40m         Normal   Started                 pod/app-prod-frontend-6498dd9c9-9fkp6     Container started
+40m         Normal   Pulled                  pod/app-prod-frontend-6498dd9c9-9fkp6     Successfully pulled image "nginxinc/nginx-unprivileged:1.27" in 4m48.18s (4m48.18s including waiting). Image size: 72403517 bytes.
+40m         Normal   Started                 pod/app-prod-frontend-6498dd9c9-4p2cv     Container started
+40m         Normal   Pulled                  pod/app-prod-frontend-6498dd9c9-4p2cv     Successfully pulled image "nginxinc/nginx-unprivileged:1.27" in 4.475s (4m52.649s including waiting). Image size: 72403517 bytes.
+40m         Normal   Created                 pod/app-prod-frontend-6498dd9c9-4p2cv     Container created
+35m         Normal   Pulled                  pod/app-prod-postgres-75498c759f-445fj    Successfully pulled image "postgres:16" in 9m11.802s (9m11.802s including waiting). Image size: 166208812 bytes.
+35m         Normal   Created                 pod/app-prod-postgres-75498c759f-445fj    Container created
+35m         Normal   Started                 pod/app-prod-postgres-75498c759f-445fj    Container started

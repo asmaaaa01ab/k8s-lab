@@ -1,0 +1,8 @@
+﻿NAME                                 READY   STATUS    RESTARTS   AGE
+app-prod-api-646b469c8b-h9kr8        1/1     Running   0          45m
+app-prod-api-646b469c8b-l9h86        1/1     Running   0          45m
+app-prod-api-646b469c8b-vhxgh        1/1     Running   0          45m
+app-prod-frontend-6498dd9c9-4p2cv    1/1     Running   0          45m
+app-prod-frontend-6498dd9c9-9fkp6    1/1     Running   0          45m
+app-prod-frontend-6498dd9c9-nqv4j    1/1     Running   0          45m
+app-prod-postgres-75498c759f-445fj   1/1     Running   0          45m

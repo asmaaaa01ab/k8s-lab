@@ -1,0 +1,2 @@
+﻿NAME   STATUS   AGE   LABELS
+prod   Active   44m   kubernetes.io/metadata.name=prod,name=prod,pod-security.kubernetes.io/enforce=restricted
