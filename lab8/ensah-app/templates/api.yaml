@@ -28,7 +28,7 @@ spec:
           readinessProbe:
             httpGet:
               path: /api/health
-              port: {{ .Values.api.port }}
+              port: 9999
             initialDelaySeconds: 3
             periodSeconds: 5
           env:
