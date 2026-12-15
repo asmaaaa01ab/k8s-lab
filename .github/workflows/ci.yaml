@@ -16,7 +16,7 @@ jobs:
           python-version: "3.12"
       - name: Tests
         run: |
-          pip install flask pytest
+          pip install flask pytest "psycopg[binary]"
           cd lab8/api && PYTHONPATH=. pytest
       - uses: docker/login-action@v3
         with:
