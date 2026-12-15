@@ -1,7 +1,7 @@
 api:
   image:
     repository: ghcr.io/asmaaaa01ab/ensah-api
-    tag: "08799dac63e66e8c5c409542fe95a5f2da0a8f1c"
+    tag: "5273f2502412991ffd60db26aa45b7eb2fe17c7b"
   port: 8000
 frontend:
   image:
