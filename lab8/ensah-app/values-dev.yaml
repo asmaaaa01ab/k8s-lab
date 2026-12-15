@@ -1,15 +1,13 @@
 api:
   image:
     repository: ghcr.io/asmaaaa01ab/ensah-api
-    tag: "initial"
+    tag: "08799dac63e66e8c5c409542fe95a5f2da0a8f1c"
   port: 8000
-
 frontend:
   image:
     repository: nginxinc/nginx-unprivileged
     tag: "1.27"
   port: 8080
-
 gateway:
   name: eg
   namespace: dev
